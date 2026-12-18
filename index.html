@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Archipelago: Courier of the Rising Tide</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>Neon Archipelago</h1><p class="sub">Courier of the Rising Tide — an original AI-assisted browser game. Deliver cargo between islands before the tide rises. NPC harbour-masters remember how you play and adapt missions, prices and patrols.</p>
+<canvas id="game" width="960" height="540" aria-label="Playable game canvas"></canvas>
+<div class="hud"><span id="score">Score 0</span><span id="tide">Tide 0%</span><span id="mission">Mission: —</span><button id="restart">Restart</button></div>
+<p class="help">Move: WASD / arrow keys / touch-drag. Pick up glowing cargo, deliver to the marked harbour. Avoid patrol boats. Press <b>E</b> near a harbour to talk: the harbour-master AI reacts to your delivery history (fast, careful, or reckless) and changes the next mission.</p>
+<p id="dialogue" aria-live="polite"></p>
+</main><script src="game.js"></script></body></html>
